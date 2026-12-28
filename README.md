@@ -10,7 +10,7 @@ Dados abertos da [Apolo](https://www.apolomedicina.com.br/): os temas que mais a
 
 Cada linha é um capítulo da Apostila da Apolo. O número de cada tema conta as questões de prova do acervo da Apolo sobre ele desde 2021. Ele mostra onde as provas mais insistiram, não o que vai cair.
 
-Esta cópia tem 990 temas e foi atualizada em 25/12/2026. A versão mais recente está sempre em <https://www.apolomedicina.com.br/dados>.
+Esta cópia tem 990 temas e foi atualizada em 28/12/2026. A versão mais recente está sempre em <https://www.apolomedicina.com.br/dados>.
 
 ## Arquivos
 
@@ -27,7 +27,7 @@ Colunas do CSV: `area`, `especialidade`, `tema`, `incidencia` (questões de prov
 
 ## Como citar
 
-> Apolo. Temas mais cobrados nas provas de residência médica. Atualizado em 25/12/2026. Disponível em: https://www.apolomedicina.com.br/dados. Licença CC BY 4.0.
+> Apolo. Temas mais cobrados nas provas de residência médica. Atualizado em 28/12/2026. Disponível em: https://www.apolomedicina.com.br/dados. Licença CC BY 4.0.
 
 ## Incorporar no seu site
 
